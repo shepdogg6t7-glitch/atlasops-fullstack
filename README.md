@@ -228,3 +228,7 @@ Test configuration is in `pytest.ini` (asyncio auto mode, tests under `apps/api/
 ## License
 
 Apache 2.0 — see [LICENSE](LICENSE).
+
+## Cost & Free-Tier
+
+The live demo is hosted on Vercel (frontend-only, bundled sample data, no backend). Vercel's hobby tier is free for personal use; verify current limits at [Vercel pricing](https://vercel.com/pricing). The full stack is self-hosted locally via Docker Compose ($0, runs on your own hardware) and does not use any paid cloud service by default. Optional cloud deployment would incur infrastructure charges; verify against your provider's pricing before deploying publicly.
